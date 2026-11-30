@@ -2,7 +2,7 @@ public final class TicTacToeBoard {
   private static final int SIZE = 3; 
   private final Mark[][] board; 
 
-  pucblic TicTacToeBoard() {
+  public TicTacToeBoard() {
     this.board = new Mark[SIZE][SIZE]; 
 
     for (int row = 0; row < SIZE; row++) {
